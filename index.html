@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal developer portfolio of R. Soniya — AI &amp; Data Science student and aspiring developer passionate about Artificial Intelligence, Data Science, and Web Development."
+  />
+  <meta name="theme-color" content="#070b14" />
+  <title>R. Soniya — AI &amp; Data Science Student | Aspiring Developer</title>
+
+  <!-- Inline theme bootstrap to avoid flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        var prefersDark =
+          window.matchMedia &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Google Fonts: Space Grotesk (Display), Plus Jakarta Sans (Body), JetBrains Mono (Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard & screen reader accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient colorful background mesh -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="R. Soniya Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#brand-grad)" />
+            <path
+              d="M13 12L8.5 18L13 24M23 12L27.5 18L23 24M19.5 10.5L16.5 25.5"
+              stroke="white"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <defs>
+              <linearGradient id="brand-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1" />
+                <stop offset="0.5" stop-color="#EC4899" />
+                <stop offset="1" stop-color="#06B6D4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">R. Soniya<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          aria-pressed="true"
+          title="Switch between Dark and Light mode"
+        >
+          <span class="theme-icon sun-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon moon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="theme-label" id="theme-label">Dark</span>
+        </button>
+
+        <a
+          href="assets/R-Soniya-Resume.pdf"
+          download="R-Soniya-Resume.pdf"
+          class="btn btn-sm btn-outline nav-resume-btn"
+          data-resume-download
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="7 10 12 15 17 10" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="12" y1="15" x2="12" y2="3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-section="about">About Me</a></li>
+          <li><a href="#skills" class="mobile-nav-link" data-section="skills">Technical Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link" data-section="projects">My Projects</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a
+            href="assets/R-Soniya-Resume.pdf"
+            download="R-Soniya-Resume.pdf"
+            class="btn btn-primary btn-block"
+            data-resume-download
+          >
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round" />
+              <polyline points="7 10 12 15 17 10" stroke-linecap="round" stroke-linejoin="round" />
+              <line x1="12" y1="15" x2="12" y2="3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            Download Resume (PDF)
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO / HOME SECTION ==================== -->
+    <section class="hero-section section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Learning Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            <span class="gradient-text">R. Soniya</span>
+          </h1>
+
+          <div class="hero-role-row">
+            <span class="role-prefix">&lt;/&gt;</span>
+            <p class="hero-role" id="typed-role" aria-live="polite">
+              AI &amp; Data Science Student | Aspiring Developer
+            </p>
+          </div>
+
+          <p class="hero-description">
+            Passionate about Artificial Intelligence, Data Science and Web Development.
+            Interested in building innovative projects and learning new technologies.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" stroke-linecap="round" stroke-linejoin="round" />
+                <polyline points="12 5 19 12 12 19" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a
+              href="assets/R-Soniya-Resume.pdf"
+              download="R-Soniya-Resume.pdf"
+              class="btn btn-secondary"
+              id="hero-resume-btn"
+              data-resume-download
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round" />
+                <polyline points="7 10 12 15 17 10" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="12" y1="15" x2="12" y2="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="btn btn-ghost">
+              <span>Let's Talk</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-stat">
+              <span class="stat-value">2nd Year</span>
+              <span class="stat-label">AI &amp; DS Student</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="highlight-stat">
+              <span class="stat-value">Vel Tech</span>
+              <span class="stat-label">High Tech</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="highlight-stat">
+              <span class="stat-value">Intern</span>
+              <span class="stat-label">Seeking Opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Hero Developer Showcase Card -->
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="code-studio-card" id="code-studio-card">
+            <div class="studio-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="studio-tabs" role="tablist" aria-label="Student developer profile snippets">
+                <button
+                  type="button"
+                  class="studio-tab active"
+                  role="tab"
+                  aria-selected="true"
+                  data-tab="profile"
+                >
+                  profile.js
+                </button>
+                <button
+                  type="button"
+                  class="studio-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="stack"
+                >
+                  skills.json
+                </button>
+                <button
+                  type="button"
+                  class="studio-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-tab="values"
+                >
+                  goals.md
+                </button>
+              </div>
+              <button
+                type="button"
+                class="copy-code-btn"
+                id="copy-code-btn"
+                aria-label="Copy code snippet"
+                title="Copy snippet"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="studio-body">
+              <pre class="code-block active" id="tab-profile" role="tabpanel"><code><span class="tok-kw">const</span> <span class="tok-var">student</span> <span class="tok-op">=</span> {
+  <span class="tok-prop">name</span>: <span class="tok-str">"R. Soniya"</span>,
+  <span class="tok-prop">course</span>: <span class="tok-str">"Artificial Intelligence &amp; Data Science (AI &amp; DS)"</span>,
+  <span class="tok-prop">year</span>: <span class="tok-str">"2nd Year"</span>,
+  <span class="tok-prop">college</span>: <span class="tok-str">"Vel Tech High Tech"</span>,
+  <span class="tok-prop">interests</span>: [<span class="tok-str">"AI"</span>, <span class="tok-str">"Data Science"</span>, <span class="tok-str">"Web Development"</span>],
+  <span class="tok-prop">openToInternships</span>: <span class="tok-bool">true</span>
+};</code></pre>
+
+              <pre class="code-block" id="tab-stack" role="tabpanel" hidden><code>{
+  <span class="tok-prop">"programming"</span>: [<span class="tok-str">"Python"</span>, <span class="tok-str">"JavaScript"</span>, <span class="tok-str">"SQL"</span>],
+  <span class="tok-prop">"aiAndData"</span>: [<span class="tok-str">"NumPy"</span>, <span class="tok-str">"Pandas"</span>, <span class="tok-str">"Scikit-learn"</span>],
+  <span class="tok-prop">"web"</span>: [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"Responsive Design"</span>],
+  <span class="tok-prop">"tools"</span>: [<span class="tok-str">"Git"</span>, <span class="tok-str">"GitHub"</span>, <span class="tok-str">"VS Code"</span>],
+  <span class="tok-prop">"alwaysLearning"</span>: <span class="tok-bool">true</span>
+}</code></pre>
+
+              <pre class="code-block" id="tab-values" role="tabpanel" hidden><code><span class="tok-comment"># Learning &amp; Growth Mindset</span>
+
+<span class="tok-kw">-</span> <span class="tok-prop">Foundations:</span> Strong CS, math &amp; data analysis
+<span class="tok-kw">-</span> <span class="tok-prop">Hands-On:</span> Learning by building real projects
+<span class="tok-kw">-</span> <span class="tok-prop">Clean Code:</span> Readable, structured solutions
+<span class="tok-kw">-</span> <span class="tok-prop">Internships:</span> Eager to contribute &amp; grow</code></pre>
+            </div>
+
+            <div class="studio-footer">
+              <span class="studio-status">
+                <span class="status-indicator" aria-hidden="true"></span>
+                Actively learning &amp; building
+              </span>
+              <span class="studio-lang" id="studio-lang">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Floating decorative badges -->
+          <div class="floating-badge badge-top" aria-hidden="true">
+            <span class="badge-emoji">🤖</span>
+            <span>AI &amp; Data Science</span>
+          </div>
+          <div class="floating-badge badge-bottom" aria-hidden="true">
+            <span class="badge-emoji">💻</span>
+            <span>Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Me section">
+        <span class="scroll-cue-mouse" aria-hidden="true">
+          <span class="scroll-cue-wheel"></span>
+        </span>
+        <span class="scroll-cue-text">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="about-section section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">
+            Learning, building, and <span class="gradient-text">growing in tech</span>
+          </h2>
+          <p class="section-subtitle">
+            2nd Year Artificial Intelligence and Data Science (AI &amp; DS) student at Vel Tech High Tech.
+          </p>
+        </div>
+
+        <div class="about-bento">
+          <!-- Main Bio Card -->
+          <article class="bento-card bento-bio glass-card reveal">
+            <div class="bio-header">
+              <div class="avatar-monogram" aria-hidden="true">RS</div>
+              <div>
+                <h3>Hi, I'm R. Soniya</h3>
+                <p class="bio-subtitle">2nd Year AI &amp; DS Student • Vel Tech High Tech</p>
+              </div>
+            </div>
+            <p class="bio-text">
+              I am a 2nd Year student pursuing Artificial Intelligence and Data Science (AI &amp; DS) at
+              Vel Tech High Tech, with a strong interest in Artificial Intelligence, Data Science, and Web Development.
+              I enjoy turning classroom concepts into practical code through academic and personal projects.
+            </p>
+            <p class="bio-text">
+              Currently focused on strengthening my foundations in Python, data analysis, HTML5, CSS3, and JavaScript,
+              I am actively looking for internship opportunities where I can learn new technologies, collaborate with teams,
+              and grow as a developer.
+            </p>
+
+            <div class="about-actions">
+              <a
+                href="assets/R-Soniya-Resume.pdf"
+                download="R-Soniya-Resume.pdf"
+                class="btn btn-primary"
+                data-resume-download
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round" />
+                  <polyline points="7 10 12 15 17 10" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="12" y1="15" x2="12" y2="3" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a href="assets/resume.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <span>View Printable Resume</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Education Section Card -->
+          <article class="bento-card bento-journey glass-card reveal reveal-delay-1" id="education">
+            <h3 class="card-heading">
+              <span class="heading-accent accent-cyan" aria-hidden="true"></span>
+              Education
+            </h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot dot-violet" aria-hidden="true"></span>
+                <div class="timeline-meta">2nd Year &bull; Current</div>
+                <h4 class="timeline-title">Artificial Intelligence and Data Science (AI &amp; DS)</h4>
+                <p class="timeline-desc">
+                  <strong>Vel Tech High Tech</strong> &mdash; Studying core foundations in Artificial Intelligence,
+                  Data Science, Data Structures, Algorithms, and Database Management Systems.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot dot-pink" aria-hidden="true"></span>
+                <div class="timeline-meta">Hands-On Learning</div>
+                <h4 class="timeline-title">Academic &amp; Personal Projects</h4>
+                <p class="timeline-desc">
+                  Developing Python data notebooks, introductory ML models, and responsive websites using HTML5, CSS3, and JavaScript.
+                </p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot dot-cyan" aria-hidden="true"></span>
+                <div class="timeline-meta">Career Objective</div>
+                <h4 class="timeline-title">Seeking Developer Internships</h4>
+                <p class="timeline-desc">
+                  Eager to join an engineering or data team as an intern to learn industry practices and contribute to collaborative projects.
+                </p>
+              </li>
+            </ol>
+          </article>
+
+          <!-- Highlight Cards Row -->
+          <article class="bento-card bento-pill glass-card reveal">
+            <div class="pill-icon pill-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring machine learning algorithms, model evaluation, and foundational AI concepts.</p>
+          </article>
+
+          <article class="bento-card bento-pill glass-card reveal reveal-delay-1">
+            <div class="pill-icon pill-pink" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Building responsive, accessible interfaces with semantic HTML5, modern CSS3, and JavaScript.</p>
+          </article>
+
+          <article class="bento-card bento-pill glass-card reveal reveal-delay-2">
+            <div class="pill-icon pill-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polyline>
+              </svg>
+            </div>
+            <h3>Data Science</h3>
+            <p>Analyzing structured datasets, cleaning data, and visualizing insights with Python libraries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section class="skills-section section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Skills</span>
+          <h2 class="section-title">
+            Skills &amp; technologies I'm <span class="gradient-text">working with</span>
+          </h2>
+          <p class="section-subtitle">
+            Filter by area to explore the languages, data tools, and web technologies from my coursework and personal projects.
+          </p>
+        </div>
+
+        <!-- Interactive Skill Category Filters -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-skill-filter="all">
+            All Skills
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="ai-ds">
+            AI &amp; Data Science
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="web">
+            Web Development
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="programming">
+            Programming &amp; DB
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-skill-filter="tools">
+            Tools &amp; Workflow
+          </button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skills-grid">
+          <!-- AI & Data Science -->
+          <article class="skill-card glass-card reveal" data-category="ai-ds">
+            <div class="skill-top">
+              <div class="skill-badge badge-pink">Python</div>
+              <span class="skill-level">Core</span>
+            </div>
+            <h3>Python &amp; Data Analysis</h3>
+            <p>Writing clean scripts and exploring datasets with NumPy, Pandas, and Matplotlib in Jupyter Notebooks.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-pink" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="ai-ds">
+            <div class="skill-top">
+              <div class="skill-badge badge-violet">AI / ML</div>
+              <span class="skill-level">Coursework</span>
+            </div>
+            <h3>Machine Learning Basics</h3>
+            <p>Supervised &amp; unsupervised learning concepts, preprocessing, and model evaluation with Scikit-learn.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-violet" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <!-- Web Development -->
+          <article class="skill-card glass-card reveal" data-category="web">
+            <div class="skill-top">
+              <div class="skill-badge badge-orange">HTML5</div>
+              <span class="skill-level">Core</span>
+            </div>
+            <h3>Semantic HTML5</h3>
+            <p>Accessible page landmarks, clean document structure, forms, and SEO-friendly markup.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-orange" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="web">
+            <div class="skill-top">
+              <div class="skill-badge badge-cyan">CSS3</div>
+              <span class="skill-level">Core</span>
+            </div>
+            <h3>Modern CSS3 &amp; Responsive UI</h3>
+            <p>Flexbox, CSS Grid, custom properties, Dark/Light theming, and mobile-first responsive layouts.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-cyan" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="web">
+            <div class="skill-top">
+              <div class="skill-badge badge-amber">JavaScript</div>
+              <span class="skill-level">Practicing</span>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>DOM manipulation, interactive UI components, event handling, form validation, and Fetch API basics.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-amber" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <!-- Programming & DB -->
+          <article class="skill-card glass-card reveal" data-category="programming">
+            <div class="skill-top">
+              <div class="skill-badge badge-indigo">SQL</div>
+              <span class="skill-level">Coursework</span>
+            </div>
+            <h3>SQL &amp; Relational Databases</h3>
+            <p>Designing normalized schemas, writing SELECT/JOIN queries, and managing structured data.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-indigo" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <article class="skill-card glass-card reveal" data-category="programming">
+            <div class="skill-top">
+              <div class="skill-badge badge-emerald">CS Core</div>
+              <span class="skill-level">Coursework</span>
+            </div>
+            <h3>DSA &amp; Problem Solving</h3>
+            <p>Arrays, linked lists, trees, sorting, searching, and object-oriented programming principles.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-emerald" style="--target-width: 100%"></span>
+            </div>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card glass-card reveal" data-category="tools">
+            <div class="skill-top">
+              <div class="skill-badge badge-cyan">Git &amp; IDE</div>
+              <span class="skill-level">Daily Use</span>
+            </div>
+            <h3>Git, GitHub &amp; VS Code</h3>
+            <p>Version control, branching, repositories, Jupyter Notebooks, and browser DevTools debugging.</p>
+            <div class="skill-meter" aria-hidden="true">
+              <span class="skill-fill fill-cyan" style="--target-width: 100%"></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Core Strengths Strip -->
+        <div class="practices-strip glass-card reveal">
+          <span class="practices-label">Learning Focus:</span>
+          <div class="practices-tags">
+            <span class="practice-tag">Machine Learning Foundations</span>
+            <span class="practice-tag">Exploratory Data Analysis</span>
+            <span class="practice-tag">Responsive Web Design</span>
+            <span class="practice-tag">Clean &amp; Readable Code</span>
+            <span class="practice-tag">Continuous Learning</span>
+            <span class="practice-tag">Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MY PROJECTS SECTION ==================== -->
+    <section class="projects-section section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / My Projects</span>
+          <h2 class="section-title">
+            Featured <span class="gradient-text">GitHub project</span>
+          </h2>
+          <p class="section-subtitle">
+            My completed web development project built to simplify event registration for college students.
+          </p>
+        </div>
+
+        <div class="projects-grid single-project" id="projects-grid">
+          <!-- Actual GitHub Project -->
+          <article class="project-card featured-single glass-card reveal" data-project-category="web" data-project-id="symposium">
+            <div class="project-preview preview-violet">
+              <div class="mock-window">
+                <div class="mock-bar"><span></span><span></span><span></span></div>
+                <div class="mock-symposium">
+                  <div class="symp-banner"></div>
+                  <div class="symp-fields">
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="symp-submit"></div>
+                </div>
+              </div>
+              <span class="project-badge">Web Development</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta-row">
+                <span class="project-year">Web Development</span>
+                <span class="project-tag-highlight">Status: Completed</span>
+              </div>
+              <h3 class="project-title">College Symposium Registration Website</h3>
+              <p class="project-summary">
+                A web-based platform developed to help college students register for symposium events easily.
+                It provides a simple and user-friendly registration process for participants.
+              </p>
+              <ul class="tech-pills" aria-label="Project highlights">
+                <li>Web Development</li>
+                <li>Event Registration</li>
+                <li>User-Friendly UI</li>
+                <li>Completed</li>
+              </ul>
+              <div class="project-actions">
+                <button type="button" class="btn btn-sm btn-primary project-details-btn" data-project-id="symposium">
+                  Project Details
+                </button>
+                <a
+                  href="https://github.com/Soniyarass/college-symposium"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline"
+                  title="View College Symposium Registration Website on GitHub"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>GitHub Repository</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Contact</span>
+          <h2 class="section-title">
+            Let's connect &amp; <span class="gradient-text">collaborate</span>
+          </h2>
+          <p class="section-subtitle">
+            Open to internship opportunities, student collaborations, and learning projects. Feel free to reach out!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info & Social Media Column -->
+          <div class="contact-info-col reveal">
+            <div class="glass-card contact-card">
+              <span class="contact-kicker">Direct Email</span>
+              <h3 class="contact-email-heading">
+                <a href="mailto:soniya.dev@example.com" id="contact-email-link">
+                  soniya.dev@example.com
+                </a>
+              </h3>
+              <p class="contact-note">
+                Thank you for visiting my portfolio. I welcome internship inquiries, feedback on my projects, and opportunities to learn and contribute.
+              </p>
+
+              <div class="email-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="copy-email-btn">
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span>Copy Email Address</span>
+                </button>
+                <a href="mailto:soniya.dev@example.com?subject=Portfolio%20Inquiry" class="btn btn-outline btn-sm">
+                  Open Mail App
+                </a>
+              </div>
+            </div>
+
+            <div class="glass-card social-card">
+              <span class="contact-kicker">Connect Online</span>
+              <div class="social-grid">
+                <a
+                  href="https://github.com/Soniyarass"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-tile tile-github"
+                >
+                  <span class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                    </svg>
+                  </span>
+                  <span class="social-meta">
+                    <strong>GitHub</strong>
+                    <span>Code &amp; Repos</span>
+                  </span>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-tile tile-linkedin"
+                >
+                  <span class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                    </svg>
+                  </span>
+                  <span class="social-meta">
+                    <strong>LinkedIn</strong>
+                    <span>Connect</span>
+                  </span>
+                </a>
+
+                <a
+                  href="https://www.kaggle.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-tile tile-twitter"
+                >
+                  <span class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 20V10"></path>
+                      <path d="M18 20V4"></path>
+                      <path d="M6 20v-4"></path>
+                    </svg>
+                  </span>
+                  <span class="social-meta">
+                    <strong>Kaggle</strong>
+                    <span>Data Notebooks</span>
+                  </span>
+                </a>
+
+                <a
+                  href="mailto:soniya.dev@example.com"
+                  class="social-tile tile-codepen"
+                >
+                  <span class="social-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <span class="social-meta">
+                    <strong>Email</strong>
+                    <span>Direct Message</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-col reveal reveal-delay-1">
+            <form class="glass-card contact-form" id="contact-form" novalidate>
+              <h3 class="form-title">Send a Message</h3>
+              <p class="form-subtitle">Fill out the form and I'll get back to you promptly.</p>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="sender-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="sender-name"
+                    name="name"
+                    placeholder="Alex Morgan"
+                    required
+                    autocomplete="name"
+                  />
+                  <span class="field-error" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sender-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="sender-email"
+                    name="email"
+                    placeholder="alex@company.com"
+                    required
+                    autocomplete="email"
+                  />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message-subject">Subject</label>
+                <input
+                  type="text"
+                  id="message-subject"
+                  name="subject"
+                  placeholder="Internship / Project Collaboration"
+                  required
+                />
+                <span class="field-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message-body">Message</label>
+                <textarea
+                  id="message-body"
+                  name="message"
+                  rows="5"
+                  placeholder="Share details about an internship opportunity or project..."
+                  required
+                ></textarea>
+                <span class="field-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-block" id="submit-contact-btn">
+                  <span>Send Message</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">R. Soniya<span class="brand-dot">.</span></span>
+        <p>Designed &amp; engineered with HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+
+      <nav aria-label="Footer Navigation" class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> R. Soniya. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- Project Case Study Modal -->
+  <div
+    class="modal-overlay"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="modal-category" id="modal-category">Web Development</span>
+        <h3 class="modal-title" id="modal-title">College Symposium Registration Website</h3>
+        <p class="modal-summary" id="modal-summary"></p>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Project Goal</h4>
+          <p id="modal-challenge"></p>
+        </div>
+        <div class="modal-section">
+          <h4>What I Built &amp; Learned</h4>
+          <p id="modal-solution"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Key Highlights</h4>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+        <div class="modal-section">
+          <h4>Tags &amp; Focus</h4>
+          <ul class="tech-pills" id="modal-tech"></ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <a href="#" id="modal-live-link" target="_blank" rel="noopener noreferrer" class="btn btn-primary" hidden>
+          Live Preview
+        </a>
+        <a href="https://github.com/Soniyarass/college-symposium" id="modal-repo-link" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          View GitHub Repository
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
