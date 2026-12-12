@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Annots [7 0 R] /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2084 >>
+stream
+0.85 w 0.88 0.90 0.95 RG 54 694 m 558 694 l S
+BT /F2 22 Tf 0.15 0.18 0.45 rg 54 745 Td (R. SONIYA) Tj ET
+BT /F2 12 Tf 0.31 0.27 0.90 rg 54 724 Td (AI & Data Science Student \(2nd Year\) | Aspiring Developer) Tj ET
+BT /F1 9.5 Tf 0.35 0.40 0.48 rg 54 706 Td (Vel Tech High Tech  |  soniya.dev@example.com  |  Seeking Internships) Tj ET
+BT /F2 11 Tf 0.31 0.27 0.90 rg 54 672 Td (OBJECTIVE) Tj ET
+BT /F1 10 Tf 0.10 0.12 0.18 rg 54 655 Td (2nd Year AI & Data Science student at Vel Tech High Tech, passionate about) Tj ET
+BT /F1 10 Tf 0.10 0.12 0.18 rg 54 641 Td (Artificial Intelligence, Data Science, and Web Development.) Tj ET
+BT /F2 11 Tf 0.31 0.27 0.90 rg 54 608 Td (EDUCATION) Tj ET
+BT /F2 10.5 Tf 0.10 0.12 0.18 rg 54 591 Td (Artificial Intelligence and Data Science \(AI & DS\) - 2nd Year) Tj ET
+BT /F2 10 Tf 0.25 0.30 0.42 rg 54 576 Td (Vel Tech High Tech) Tj ET
+BT /F1 9.5 Tf 0.20 0.24 0.32 rg 54 561 Td (- Relevant Coursework: AI Fundamentals, Data Science, Data Structures, Algorithms, DBMS.) Tj ET
+BT /F2 11 Tf 0.31 0.27 0.90 rg 54 527 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 0.10 0.12 0.18 rg 54 510 Td (AI & Data Science: Python, NumPy, Pandas, Matplotlib, Scikit-learn \(Basics\), Jupyter) Tj ET
+BT /F1 10 Tf 0.10 0.12 0.18 rg 54 495 Td (Web Development: HTML5, CSS3, Responsive Design, JavaScript \(ES6+\)) Tj ET
+BT /F1 10 Tf 0.10 0.12 0.18 rg 54 480 Td (Databases & CS Core: SQL, Data Structures & Algorithms, OOP Fundamentals) Tj ET
+BT /F1 10 Tf 0.10 0.12 0.18 rg 54 465 Td (Tools: Git, GitHub, VS Code) Tj ET
+BT /F2 11 Tf 0.31 0.27 0.90 rg 54 431 Td (PROJECTS) Tj ET
+BT /F2 10.5 Tf 0.10 0.12 0.18 rg 54 413 Td (College Symposium Registration Website \(Web Development | Completed\)) Tj ET
+BT /F1 9.5 Tf 0.20 0.24 0.32 rg 54 398 Td (- A web-based platform developed to help college students register for symposium events easily.) Tj ET
+BT /F1 9.5 Tf 0.20 0.24 0.32 rg 54 383 Td (- Provides a simple and user-friendly registration process for participants.) Tj ET
+BT /F1 9.5 Tf 0.25 0.22 0.80 rg 54 368 Td (GitHub: https://github.com/Soniyarass/college-symposium) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [54 364 360 378] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Soniyarass/college-symposium) >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000267 00000 n 
+0000000337 00000 n 
+0000000412 00000 n 
+0000002548 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2708
+%%EOF

@@ -5,6 +5,8 @@
 
 (function () {
   'use strict';
+  if (window.__PORTFOLIO_READY__) return;
+  window.__PORTFOLIO_READY__ = true;
 
   const PROJECT_DETAILS = {
     symposium: {
